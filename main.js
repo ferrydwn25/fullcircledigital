@@ -10,6 +10,18 @@ const CONSULT_EMAIL = "marketing@fullcircledigital.cv";
   var yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
+  var track = document.getElementById("workTrack");
+  if (track) {
+    var step = function () {
+      var card = track.querySelector(".work-card");
+      return card ? card.getBoundingClientRect().width + 20 : 420;
+    };
+    var prev = document.getElementById("workPrev");
+    var next = document.getElementById("workNext");
+    if (prev) prev.addEventListener("click", function () { track.scrollBy({ left: -step(), behavior: "smooth" }); });
+    if (next) next.addEventListener("click", function () { track.scrollBy({ left: step(), behavior: "smooth" }); });
+  }
+
   var form = document.getElementById("consultForm");
   if (!form) return;
 
