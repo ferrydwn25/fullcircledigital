@@ -1,10 +1,8 @@
-// ============================================================
-// KONFIGURASI FULLCIRCLE DIGITAL
-// TODO: isi nomor WA resmi FullCircle (format internasional tanpa "+", contoh: "6281234567890").
-// Selama kosong, form konsultasi hanya menampilkan pesan tersusun + tombol salin,
-// dan tombol kirim WhatsApp disembunyikan.
-const WA_NUMBER = ""; // TODO: isi nomor WA resmi FullCircle
-// ============================================================
+// Form konsultasi FullCircle Digital.
+// Submit menyusun email ke marketing@fullcircledigital.cv (routing Cloudflare
+// ke Gmail Ferry). Tombol utama membuka mailto dengan subject dan body
+// terisi; tombol salin jadi cadangan kalau aplikasi email tidak terbuka.
+const CONSULT_EMAIL = "marketing@fullcircledigital.cv";
 
 (function () {
   "use strict";
@@ -12,14 +10,26 @@ const WA_NUMBER = ""; // TODO: isi nomor WA resmi FullCircle
   var yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
+  var track = document.getElementById("workTrack");
+  if (track) {
+    var step = function () {
+      var card = track.querySelector(".work-card");
+      return card ? card.getBoundingClientRect().width + 20 : 420;
+    };
+    var prev = document.getElementById("workPrev");
+    var next = document.getElementById("workNext");
+    if (prev) prev.addEventListener("click", function () { track.scrollBy({ left: -step(), behavior: "smooth" }); });
+    if (next) next.addEventListener("click", function () { track.scrollBy({ left: step(), behavior: "smooth" }); });
+  }
+
   var form = document.getElementById("consultForm");
   if (!form) return;
 
-  var result = document.getElementById("waResult");
-  var text = document.getElementById("waText");
-  var send = document.getElementById("waSend");
-  var copyBtn = document.getElementById("waCopy");
-  var status = document.getElementById("waStatus");
+  var result = document.getElementById("mailResult");
+  var text = document.getElementById("mailText");
+  var send = document.getElementById("mailSend");
+  var copyBtn = document.getElementById("mailCopy");
+  var status = document.getElementById("mailStatus");
 
   form.addEventListener("submit", function (event) {
     event.preventDefault();
@@ -31,11 +41,12 @@ const WA_NUMBER = ""; // TODO: isi nomor WA resmi FullCircle
     if (!nama || !butuh) {
       status.textContent = "";
       result.hidden = false;
-      text.value = "Mohon isi nama/brand dan pilih kebutuhan utama dulu, supaya pesannya lengkap.";
+      text.value = "Mohon isi nama/brand dan pilih kebutuhan utama dulu, supaya emailnya lengkap.";
       send.hidden = true;
       return;
     }
 
+    var subject = "Mini-audit gratis untuk " + nama;
     var lines = [
       "Halo FullCircle Digital, saya " + nama + ".",
       "Kebutuhan: " + butuh + "."
@@ -47,21 +58,17 @@ const WA_NUMBER = ""; // TODO: isi nomor WA resmi FullCircle
     text.value = message;
     result.hidden = false;
     status.textContent = "";
-
-    if (WA_NUMBER) {
-      send.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(message);
-      send.hidden = false;
-    } else {
-      send.hidden = true;
-      status.textContent = "Nomor WhatsApp resmi belum diisi, jadi untuk sekarang salin pesan ini lalu kirim via DM Instagram @fullcircledigital_id.";
-    }
+    send.href = "mailto:" + CONSULT_EMAIL +
+      "?subject=" + encodeURIComponent(subject) +
+      "&body=" + encodeURIComponent(message);
+    send.hidden = false;
     text.focus();
     text.select();
   });
 
   copyBtn.addEventListener("click", function () {
     if (!text.value) return;
-    var done = function () { status.textContent = "Pesan tersalin. Tempel di WhatsApp atau DM Instagram @fullcircledigital_id."; };
+    var done = function () { status.textContent = "Isi pesan tersalin. Tempel di email ke " + CONSULT_EMAIL + " atau DM Instagram @fullcircledigital_id."; };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text.value).then(done, function () {
         text.select();
