@@ -1,7 +1,7 @@
 /* FullCircle Digital, redesign Apple-clean.
    Direction: Swiss functional + photographic, per Ferry brief (clean white minimal, like Apple).
    Type: Plus Jakarta Sans, an Indonesian-designed sans, chosen deliberately instead of Inter.
-   One memorable element: the thin maroon ring behind the hero photograph. Everything else quiet.
+   One memorable element: the thin gold ring behind the hero photograph, matching the gold ring logo. Everything else quiet.
    Anti-slop: no gradients, no glass, no icon cards, no badges, no middle-tier pricing highlight. */
 
 :root {
@@ -10,7 +10,9 @@
   --ink: #1d1d1f;
   --grey: #6e6e73;
   --line: #d2d2d7;
-  --maroon: #6b1220;
+  --gold: #c99327;      /* CTA fill, ink text on it: 6.16:1 */
+  --gold-hover: #b57f1f;
+  --gold-deep: #8c5a00; /* links/small text: 5.87:1 on white, 5.39:1 on mist */
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -28,9 +30,9 @@ body {
 }
 
 img { display: block; max-width: 100%; }
-a { color: var(--maroon); text-decoration: none; }
+a { color: var(--gold-deep); text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 3px; }
-:focus-visible { outline: 2px solid var(--maroon); outline-offset: 3px; border-radius: 4px; }
+:focus-visible { outline: 2px solid var(--gold-deep); outline-offset: 3px; border-radius: 4px; }
 
 .skip {
   position: absolute; left: -9999px; top: 0;
@@ -59,11 +61,12 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .foot-brand .brand img { width: 34px; height: 34px; }
 .nav nav { display: flex; gap: 30px; margin-left: auto; }
 .nav nav a { color: var(--ink); font-size: 13px; }
+.nav nav a:hover { color: var(--gold-deep); text-decoration: none; }
 .nav-cta {
-  background: var(--maroon); color: #fff; font-size: 13px; font-weight: 600;
+  background: var(--gold); color: var(--ink); font-size: 13px; font-weight: 600;
   padding: 7px 16px; border-radius: 980px;
 }
-.nav-cta:hover { text-decoration: none; background: #57101b; }
+.nav-cta:hover { text-decoration: none; background: var(--gold-hover); }
 
 /* Hero */
 .hero { text-align: center; padding: 104px 24px 0; position: relative; overflow: clip; }
@@ -77,19 +80,19 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 }
 .hero-actions { margin-top: 34px; display: flex; justify-content: center; align-items: center; gap: 28px; flex-wrap: wrap; }
 .btn {
-  display: inline-block; background: var(--maroon); color: #fff;
+  display: inline-block; background: var(--gold); color: var(--ink);
   font: inherit; font-size: 16px; font-weight: 600;
   padding: 13px 28px; border: 0; border-radius: 980px; cursor: pointer;
 }
-.btn:hover { background: #57101b; text-decoration: none; }
+.btn:hover { background: var(--gold-hover); text-decoration: none; }
 .text-link { font-size: 16px; font-weight: 600; }
 
 .hero-visual { max-width: 1080px; margin: 72px auto 0; position: relative; }
-/* The one memorable element: a thin maroon ring, the FullCircle mark at architectural scale. */
+/* The one memorable element: a thin gold ring, the FullCircle mark at architectural scale. */
 .hero-visual::before {
   content: ""; position: absolute; z-index: 0;
   width: min(560px, 80vw); aspect-ratio: 1; border-radius: 50%;
-  border: 1.5px solid var(--maroon); opacity: 0.55;
+  border: 1.5px solid var(--gold); opacity: 0.65;
   top: -150px; right: -110px; pointer-events: none;
 }
 .hero-visual img {
@@ -124,7 +127,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .case img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 24px; }
 .case-text h3 { font-size: 30px; font-weight: 800; letter-spacing: -0.02em; }
 .case-text p { margin-top: 14px; color: var(--grey); font-size: 17px; }
-.case-text .tags { font-size: 14px; color: var(--maroon); font-weight: 600; }
+.case-text .tags { font-size: 14px; color: var(--gold-deep); font-weight: 600; }
 
 /* Gallery as an index list, not a card grid */
 .gallery { margin-top: 88px; }
@@ -137,7 +140,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   padding: 18px 4px; color: var(--ink);
 }
 .gallery a:hover { text-decoration: none; }
-.gallery a:hover .g-name { color: var(--maroon); }
+.gallery a:hover .g-name { color: var(--gold-deep); }
 .g-name { font-size: 20px; font-weight: 700; letter-spacing: -0.015em; }
 .g-cat { font-size: 14px; color: var(--grey); }
 .gallery img { width: 120px; height: 72px; object-fit: cover; border-radius: 12px; }
@@ -162,7 +165,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 /* Steps: numbering is honest here, it is a real sequence */
 .steps { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; }
 .steps li { border-top: 2px solid var(--ink); padding-top: 24px; }
-.steps span { font-size: 15px; font-weight: 800; color: var(--maroon); }
+.steps span { font-size: 15px; font-weight: 800; color: var(--gold-deep); }
 .steps h3 { margin-top: 12px; font-size: 20px; font-weight: 800; letter-spacing: -0.015em; }
 .steps p { margin-top: 10px; color: var(--grey); font-size: 15.5px; }
 
@@ -188,7 +191,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   content: "+"; position: absolute; right: 8px; top: 50%; transform: translateY(-50%);
   font-size: 26px; font-weight: 400; color: var(--grey);
 }
-.faq details[open] summary::after { content: "–"; }
+.faq details[open] summary::after { content: "–"; color: var(--gold-deep); }
 .faq details p { padding: 0 44px 28px 4px; color: var(--grey); max-width: 680px; }
 
 /* Consult form */
@@ -203,11 +206,11 @@ input, select, textarea {
   padding: 14px 16px; appearance: none;
 }
 textarea { resize: vertical; }
-input:focus, select:focus, textarea:focus { outline: 2px solid var(--maroon); outline-offset: 1px; border-color: transparent; }
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--gold-deep); outline-offset: 1px; border-color: transparent; }
 .wa-result { margin-top: 30px; }
 .wa-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 16px; }
-.btn-quiet { background: var(--paper); color: var(--maroon); border: 1px solid var(--line); }
-.btn-quiet:hover { background: var(--paper); border-color: var(--maroon); }
+.btn-quiet { background: var(--paper); color: var(--gold-deep); border: 1px solid var(--line); }
+.btn-quiet:hover { background: var(--paper); border-color: var(--gold); }
 .wa-status { margin-top: 16px; font-size: 14.5px; color: var(--grey); }
 
 /* Footer */
@@ -216,6 +219,7 @@ footer { background: var(--mist); padding: 72px 0 56px; font-size: 14.5px; color
 .foot-brand p { margin-top: 18px; max-width: 380px; }
 .foot nav { display: flex; flex-direction: column; gap: 12px; }
 .foot nav a { color: var(--grey); }
+.foot nav a:hover { color: var(--gold-deep); }
 .foot-contact p { margin-bottom: 12px; }
 
 @media (max-width: 900px) {
