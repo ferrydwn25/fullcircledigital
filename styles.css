@@ -78,7 +78,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .nav-cta:hover { text-decoration: none; background-position: 82% 82%; }
 
 /* Hero */
-.hero { text-align: center; padding: 104px 24px 0; position: relative; overflow: clip; }
+.hero { text-align: center; padding: 104px 24px 96px; position: relative; overflow: clip; }
 .hero h1 {
   font-size: clamp(42px, 6.4vw, 80px); font-weight: 800;
   letter-spacing: -0.032em; line-height: 1.05;
@@ -99,31 +99,40 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .btn:hover { background-position: 82% 82%; text-decoration: none; }
 .text-link { font-size: 16px; font-weight: 600; }
 
-/* Hero brand marquee: real client logos on quiet cards, one slow movement */
-.hero-brands { margin: 76px -24px 0; }
-.hero-brands-title { font-size: 15px; font-weight: 600; color: var(--grey); margin-bottom: 28px; }
+/* Trusted Partners: one slow row of large logo cards, as on Ferry's portfolio site.
+   Real client logos only, no name labels under them, the logos carry their own names. */
+.trusted-partners {
+  background: #f6f8f7; text-align: center;
+  padding: 92px 0 96px; overflow: clip;
+}
+.trusted-eyebrow {
+  font-size: 13px; font-weight: 700; letter-spacing: 0.22em;
+  text-transform: uppercase; color: var(--grey);
+}
+.trusted-partners h2 {
+  margin: 18px auto 0; max-width: 760px; padding: 0 24px;
+  font-size: clamp(34px, 4.4vw, 52px); font-weight: 800;
+  letter-spacing: -0.028em; line-height: 1.12;
+}
 .marquee {
-  overflow: hidden; display: grid; gap: 16px; padding: 4px 0;
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
-  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  margin-top: 60px; overflow: hidden; padding: 6px 0 14px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
 }
 .marquee-row { display: flex; width: max-content; }
 .marquee-track {
-  list-style: none; display: flex; gap: 16px; padding-right: 16px; flex-shrink: 0;
-  animation: marquee-left 46s linear infinite;
+  list-style: none; display: flex; gap: 28px; padding-right: 28px; flex-shrink: 0;
+  animation: marquee-left 58s linear infinite;
 }
-.marquee-right .marquee-track { animation-name: marquee-right; animation-duration: 54s; }
 .marquee:hover .marquee-track { animation-play-state: paused; }
 @keyframes marquee-left { to { transform: translateX(-100%); } }
-@keyframes marquee-right { from { transform: translateX(-100%); } to { transform: translateX(0); } }
 .brand-card {
-  width: 224px; height: 124px; flex-shrink: 0;
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
-  background: #fff; border: 1px solid var(--line); border-radius: 20px;
-  box-shadow: 0 10px 30px rgba(29, 29, 31, 0.05); padding: 18px 24px 14px;
+  width: 320px; height: 192px; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  background: #fff; border-radius: 24px;
+  box-shadow: 0 14px 36px rgba(29, 29, 31, 0.06); padding: 30px 40px;
 }
-.brand-card img { max-width: 148px; max-height: 62px; width: auto; height: auto; object-fit: contain; }
-.brand-card span { font-size: 13px; font-weight: 600; color: var(--grey); letter-spacing: 0.01em; }
+.brand-card img { max-width: 228px; max-height: 116px; width: auto; height: auto; object-fit: contain; }
 
 /* Brand strip */
 .brands { padding: 84px 24px 8px; text-align: center; }
@@ -320,10 +329,12 @@ footer { background: var(--mist); padding: 72px 0 56px; font-size: 14.5px; color
 @media (max-width: 640px) {
   .nav nav { display: none; }
   .nav-cta { margin-left: auto; }
-  .hero { padding-top: 72px; }
-  .hero-brands { margin-top: 56px; }
-  .brand-card { width: 172px; height: 108px; border-radius: 18px; padding: 14px 18px 12px; }
-  .brand-card img { max-width: 118px; max-height: 52px; }
+  .hero { padding-top: 72px; padding-bottom: 72px; }
+  .trusted-partners { padding: 72px 0 76px; }
+  .marquee { margin-top: 44px; }
+  .marquee-track { gap: 20px; padding-right: 20px; }
+  .brand-card { width: 264px; height: 164px; border-radius: 22px; padding: 24px 30px; }
+  .brand-card img { max-width: 190px; max-height: 98px; }
   .section { padding: 84px 0; }
   .head { margin-bottom: 48px; }
   .apps-head { display: block; }
