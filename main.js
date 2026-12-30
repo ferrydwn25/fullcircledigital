@@ -10,6 +10,57 @@ const CONSULT_EMAIL = "marketing@fullcircledigital.cv";
   var yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
+  var appsTrack = document.getElementById("appsTrack");
+  if (appsTrack) {
+    var appsCards = Array.prototype.slice.call(appsTrack.querySelectorAll(".app-card"));
+    var appsPrev = document.querySelector("[data-apps-prev]");
+    var appsNext = document.querySelector("[data-apps-next]");
+    var appsStatus = document.querySelector("[data-apps-status]");
+    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    var appsIndex = 0;
+    var appsTicking = false;
+
+    function appsStep() {
+      if (!appsCards.length) return 0;
+      var gap = parseFloat(window.getComputedStyle(appsTrack).columnGap) || 24;
+      return appsCards[0].getBoundingClientRect().width + gap;
+    }
+
+    function appsRender() {
+      if (appsStatus) appsStatus.textContent = (appsIndex + 1) + " dari " + appsCards.length;
+      if (appsPrev) appsPrev.disabled = appsIndex <= 0;
+      if (appsNext) appsNext.disabled = appsIndex >= appsCards.length - 1;
+    }
+
+    function appsGo(index) {
+      appsIndex = Math.max(0, Math.min(index, appsCards.length - 1));
+      appsTrack.scrollTo({
+        left: appsIndex * appsStep(),
+        behavior: reduceMotion.matches ? "auto" : "smooth"
+      });
+      appsRender();
+    }
+
+    if (appsPrev) appsPrev.addEventListener("click", function () { appsGo(appsIndex - 1); });
+    if (appsNext) appsNext.addEventListener("click", function () { appsGo(appsIndex + 1); });
+
+    appsTrack.addEventListener("scroll", function () {
+      if (appsTicking) return;
+      appsTicking = true;
+      window.requestAnimationFrame(function () {
+        var step = appsStep();
+        if (step) {
+          appsIndex = Math.max(0, Math.min(Math.round(appsTrack.scrollLeft / step), appsCards.length - 1));
+          appsRender();
+        }
+        appsTicking = false;
+      });
+    }, { passive: true });
+
+    window.addEventListener("resize", appsRender);
+    appsRender();
+  }
+
   var form = document.getElementById("consultForm");
   if (!form) return;
 

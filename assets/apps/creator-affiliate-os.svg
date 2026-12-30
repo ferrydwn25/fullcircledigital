@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Antarmuka Creator and Affiliate OS</title><desc id="desc">Rencana konten 30 hari, kalkulator komisi, dan tracker deal kreator.</desc>
+<rect width="1200" height="760" fill="#f6f3fb"/>
+<rect x="56" y="52" width="1088" height="656" rx="32" fill="#fff" stroke="#ddd3f2"/>
+<rect x="56" y="52" width="1088" height="132" rx="32" fill="#1b1035"/><rect x="56" y="150" width="1088" height="34" fill="#1b1035"/>
+<circle cx="132" cy="118" r="34" fill="rgba(255,255,255,.14)" stroke="rgba(255,255,255,.4)"/>
+<circle cx="120" cy="108" r="11" fill="#fff"/><circle cx="146" cy="108" r="11" fill="#fff" opacity=".72"/><path d="M102 142c4-16 32-16 36 0M128 142c4-16 32-16 36 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<text x="190" y="108" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="38" font-weight="800" fill="#fff">Creator &amp; Affiliate OS</text>
+<text x="190" y="146" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="20" fill="#d8ccf5">Rencana, komisi, dan deal dalam satu pipeline.</text>
+<g font-family="Plus Jakarta Sans, Arial, sans-serif">
+<text x="104" y="246" font-size="24" font-weight="800" fill="#1d1d1f">Rencana 30 hari</text>
+<g font-size="19" font-weight="700" fill="#1d1d1f">
+<rect x="104" y="278" width="430" height="64" rx="16" fill="#f6f3fb"/><text x="132" y="318">Hook dari masalah audiens</text>
+<rect x="104" y="358" width="430" height="64" rx="16" fill="#f6f3fb"/><text x="132" y="398">Format faceless dan wajah</text>
+<rect x="104" y="438" width="430" height="64" rx="16" fill="#f6f3fb"/><text x="132" y="478">CTA yang sama, diulang rapi</text>
+</g>
+<rect x="104" y="552" width="270" height="58" rx="29" fill="#3b2a6b"/><text x="239" y="589" text-anchor="middle" font-size="19" font-weight="800" fill="#fff">Buat rencana 30 hari</text>
+</g>
+<rect x="620" y="222" width="420" height="488" rx="28" fill="#1b1035"/>
+<text x="672" y="292" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="3" fill="#c9b8f5">TRACKER DEAL</text>
+<g font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="20" font-weight="700">
+<rect x="672" y="330" width="316" height="62" rx="16" fill="rgba(255,255,255,.10)"/><text x="700" y="370" fill="#fff">Negosiasi</text><circle cx="940" cy="361" r="11" fill="#e9ba52"/>
+<rect x="672" y="414" width="316" height="62" rx="16" fill="rgba(255,255,255,.10)"/><text x="700" y="454" fill="#fff">Produksi</text><circle cx="940" cy="445" r="11" fill="#64d2ff"/>
+<rect x="672" y="498" width="316" height="62" rx="16" fill="rgba(255,255,255,.10)"/><text x="700" y="538" fill="#fff">Tayang</text><circle cx="940" cy="529" r="11" fill="#35c759"/>
+</g>
+<text x="672" y="636" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="20" fill="#d8ccf5">Kalkulator komisi menghitung mundur</text>
+<text x="672" y="668" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="20" fill="#d8ccf5">ke kebutuhan konten.</text>
+</svg>

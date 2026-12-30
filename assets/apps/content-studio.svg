@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Antarmuka Content Studio</title><desc id="desc">Brief konten dan carousel builder.</desc>
+<rect width="1200" height="760" fill="#faf6f1"/>
+<rect x="56" y="52" width="1088" height="656" rx="32" fill="#fff" stroke="#e3d8ca"/>
+<rect x="56" y="52" width="1088" height="132" rx="32" fill="#4a0e0e"/>
+<rect x="56" y="150" width="1088" height="34" fill="#4a0e0e"/>
+<circle cx="132" cy="118" r="34" fill="rgba(255,255,255,.14)" stroke="rgba(255,255,255,.4)"/>
+<path d="M118 136l28-38 8 8-28 38-14 4z" fill="#fff"/>
+<text x="190" y="108" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="38" font-weight="800" fill="#fff">Content Studio</text>
+<text x="190" y="146" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="20" fill="#f3d8d8">Hook, skrip, dan carousel dari satu brief.</text>
+<g font-family="Plus Jakarta Sans, Arial, sans-serif">
+<text x="104" y="246" font-size="24" font-weight="800" fill="#1d1d1f">Brief konten</text>
+<text x="104" y="292" font-size="17" font-weight="700" fill="#6e6e73">Produk / brand</text>
+<rect x="104" y="308" width="430" height="58" rx="14" fill="#fff" stroke="#d2d2d7"/><text x="128" y="345" font-size="19" fill="#8a8a8e">Nama produk kamu</text>
+<text x="104" y="410" font-size="17" font-weight="700" fill="#6e6e73">Masalah utama audiens</text>
+<rect x="104" y="426" width="430" height="92" rx="14" fill="#fff" stroke="#d2d2d7"/><text x="128" y="466" font-size="19" fill="#8a8a8e">Tulis masalahnya secara spesifik</text>
+<rect x="104" y="552" width="230" height="58" rx="29" fill="#7b1e1e"/><text x="219" y="589" text-anchor="middle" font-size="19" font-weight="800" fill="#fff">Buat paket konten</text>
+<rect x="352" y="552" width="182" height="58" rx="29" fill="#fff" stroke="#d2d2d7"/><text x="443" y="589" text-anchor="middle" font-size="18" font-weight="700" fill="#1d1d1f">Simpan proyek</text>
+</g>
+<rect x="650" y="222" width="390" height="488" rx="28" fill="#2a060d"/>
+<circle cx="1000" cy="270" r="72" fill="none" stroke="#c99327" stroke-width="7" opacity=".65"/>
+<text x="704" y="308" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="3" fill="#e9ba52">CAROUSEL BUILDER</text>
+<text x="704" y="386" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="48" font-weight="800" fill="#fff">Slide</text>
+<text x="704" y="444" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="48" font-weight="800" fill="#fff">pembuka</text>
+<text x="704" y="504" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="21" fill="#e8d8c8">Geser untuk membaca</text>
+<text x="704" y="536" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="21" fill="#e8d8c8">cara membereskannya.</text>
+<g fill="#fff"><circle cx="704" cy="648" r="7"/><circle cx="734" cy="648" r="7" opacity=".35"/><circle cx="764" cy="648" r="7" opacity=".35"/><circle cx="794" cy="648" r="7" opacity=".35"/></g>
+<text x="930" y="656" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#e9ba52">1080 × 1350</text>
+</svg>

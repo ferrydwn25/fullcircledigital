@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Antarmuka Listing Generator OS</title><desc id="desc">Data produk, hasil listing, kata kunci, FAQ, dan skor listing.</desc>
+<rect width="1200" height="760" fill="#fbf7ea"/>
+<rect x="56" y="52" width="1088" height="656" rx="32" fill="#fff" stroke="#e8dcbc"/>
+<rect x="56" y="52" width="1088" height="132" rx="32" fill="#3a2a00"/><rect x="56" y="150" width="1088" height="34" fill="#3a2a00"/>
+<circle cx="132" cy="118" r="34" fill="rgba(255,255,255,.14)" stroke="rgba(255,255,255,.4)"/>
+<path d="M108 108h48l-5 34H113zM118 108a14 14 0 0 1 28 0" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+<text x="190" y="108" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="38" font-weight="800" fill="#fff">Listing Generator OS</text>
+<text x="190" y="146" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="20" fill="#f3e2ae">Listing yang menjual, tanpa mengarang spesifikasi.</text>
+<g font-family="Plus Jakarta Sans, Arial, sans-serif">
+<text x="104" y="246" font-size="24" font-weight="800" fill="#1d1d1f">Data produk</text>
+<text x="104" y="292" font-size="17" font-weight="700" fill="#6e6e73">Nama produk</text><rect x="104" y="308" width="430" height="58" rx="14" fill="#fff" stroke="#d2d2d7"/><text x="128" y="345" font-size="19" fill="#8a8a8e">Tulis fakta produknya</text>
+<text x="104" y="410" font-size="17" font-weight="700" fill="#6e6e73">Fitur dan manfaat</text><rect x="104" y="426" width="430" height="92" rx="14" fill="#fff" stroke="#d2d2d7"/><text x="128" y="466" font-size="19" fill="#8a8a8e">Satu fakta per baris</text>
+<rect x="104" y="552" width="210" height="58" rx="29" fill="#8a6d00"/><text x="209" y="589" text-anchor="middle" font-size="19" font-weight="800" fill="#fff">Buat listing</text>
+<rect x="330" y="552" width="204" height="58" rx="29" fill="#fff" stroke="#d2d2d7"/><text x="432" y="589" text-anchor="middle" font-size="18" font-weight="700" fill="#1d1d1f">Simpan proyek</text>
+</g>
+<rect x="620" y="222" width="420" height="488" rx="28" fill="#1d1d1f"/>
+<text x="672" y="292" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="3" fill="#e9ba52">HASIL LISTING</text>
+<g font-family="Plus Jakarta Sans, Arial, sans-serif">
+<text x="672" y="352" font-size="25" font-weight="800" fill="#fff">Pilihan judul</text>
+<rect x="672" y="378" width="316" height="14" rx="7" fill="#f5f5f7"/><rect x="672" y="408" width="252" height="14" rx="7" fill="#a1a1a6"/>
+<text x="672" y="482" font-size="25" font-weight="800" fill="#fff">Deskripsi dan FAQ</text>
+<rect x="672" y="508" width="316" height="12" rx="6" fill="#d8d8dc"/><rect x="672" y="536" width="286" height="12" rx="6" fill="#a1a1a6"/><rect x="672" y="564" width="224" height="12" rx="6" fill="#a1a1a6"/>
+<rect x="672" y="622" width="150" height="46" rx="23" fill="#c9a227"/><text x="747" y="652" text-anchor="middle" font-size="18" font-weight="800" fill="#1d1d1f">Skor listing</text>
+<text x="842" y="652" font-size="18" font-weight="700" fill="#f3e2ae">cek sebelum naik</text>
+</g>
+</svg>
