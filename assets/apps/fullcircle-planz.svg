@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Antarmuka FullCircle Planz</title><desc id="desc">Panel insight, riset kompetitor, content plan, dan report konten.</desc>
+<rect width="1200" height="760" fill="#faf6f1"/>
+<rect x="0" y="0" width="270" height="760" fill="#2a060d"/>
+<circle cx="72" cy="78" r="34" fill="none" stroke="#d4af37" stroke-width="10"/><circle cx="72" cy="78" r="15" fill="none" stroke="#f3d68f" stroke-width="6"/>
+<text x="122" y="72" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="27" font-weight="800" fill="#fff">FullCircle</text>
+<text x="122" y="104" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="27" font-weight="800" fill="#fff">Planz<tspan fill="#d4af37">.</tspan></text>
+<g font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="21" font-weight="700">
+<rect x="34" y="170" width="202" height="54" rx="16" fill="#7b1e1e"/><text x="58" y="205" fill="#fff">Dashboard</text>
+<text x="58" y="270" fill="#e8d8c8">Insight</text><text x="58" y="330" fill="#e8d8c8">Kompetitor</text>
+<text x="58" y="390" fill="#e8d8c8">Content Plan</text><text x="58" y="450" fill="#e8d8c8">Report Konten</text><text x="58" y="510" fill="#e8d8c8">Affiliator</text>
+</g>
+<text x="330" y="92" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="42" font-weight="800" fill="#1d1d1f">Insight performa</text>
+<text x="330" y="132" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="21" fill="#6e6e73">Performa dibaca per platform, bukan sekadar total views.</text>
+<g font-family="Plus Jakarta Sans, Arial, sans-serif">
+<rect x="330" y="176" width="150" height="46" rx="23" fill="#1d1d1f"/><text x="405" y="206" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">Instagram</text>
+<rect x="496" y="176" width="124" height="46" rx="23" fill="#fff" stroke="#d2d2d7"/><text x="558" y="206" text-anchor="middle" font-size="19" font-weight="700" fill="#1d1d1f">TikTok</text>
+<rect x="636" y="176" width="130" height="46" rx="23" fill="#fff" stroke="#d2d2d7"/><text x="701" y="206" text-anchor="middle" font-size="19" font-weight="700" fill="#1d1d1f">Threads</text>
+</g>
+<rect x="330" y="258" width="800" height="238" rx="28" fill="#fff" stroke="#e3d8ca"/>
+<text x="374" y="314" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="24" font-weight="800" fill="#1d1d1f">Konten naik dan turun</text>
+<g stroke="#e7e0d6" stroke-width="2"><path d="M374 368h712M374 418h712M374 468h712"/></g>
+<path d="M386 452 C470 430 520 386 604 398 S760 338 846 356 S1010 292 1082 310" fill="none" stroke="#7b1e1e" stroke-width="8" stroke-linecap="round"/>
+<path d="M386 474 C486 462 552 438 642 444 S820 402 920 414 S1040 374 1082 382" fill="none" stroke="#c99327" stroke-width="6" stroke-linecap="round"/>
+<g font-family="Plus Jakarta Sans, Arial, sans-serif">
+<rect x="330" y="532" width="248" height="150" rx="24" fill="#fff" stroke="#e3d8ca"/><text x="362" y="584" font-size="21" font-weight="800" fill="#1d1d1f">Riset kompetitor</text><text x="362" y="622" font-size="18" fill="#6e6e73">Akun pembanding</text><text x="362" y="650" font-size="18" fill="#6e6e73">yang nyata</text>
+<rect x="606" y="532" width="248" height="150" rx="24" fill="#fff" stroke="#e3d8ca"/><text x="638" y="584" font-size="21" font-weight="800" fill="#1d1d1f">Content plan</text><text x="638" y="622" font-size="18" fill="#6e6e73">Jadwal konten</text><text x="638" y="650" font-size="18" fill="#6e6e73">satu tempat</text>
+<rect x="882" y="532" width="248" height="150" rx="24" fill="#1d1d1f"/><text x="914" y="584" font-size="21" font-weight="800" fill="#fff">Report Konten</text><text x="914" y="622" font-size="18" fill="#d8d8dc">Dasar keputusan</text><text x="914" y="650" font-size="18" fill="#d8d8dc">berikutnya</text>
+</g>
+</svg>
